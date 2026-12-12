@@ -46,3 +46,6 @@ To even run this you need to have songLib have atleast one song in it.
 
 Playlists are coming soon.
 
+ABSOLUTELY NO AI WAS USED IN THE CREATION OF THIS PROJECT. Honestly I feel using AI todo things takes the fun out of programming in the first place.
+
+Later this project will be open-sourced. I'm just too lazy too. Also the code is horrendus.
