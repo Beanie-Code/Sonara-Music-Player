@@ -10,6 +10,7 @@ Here is how the player looks!!
 <img width="949" height="620" alt="Screenshot 2026-12-11 204354" src="https://github.com/user-attachments/assets/94d347c9-2f73-41f0-8fa8-dbedf9ad0285" />
 
 Keep in mind none of the audio files will be included. All of the audio & images was sourced from https://archive.org/details/lp_the-koto-music-of-japan_various/disc1/01.01.+Echigojishi+(Folk+Song).mp3.
+
 These audio files were used as examples since the player requires audio files otherwise it will not run. That is a very important note.
 How to get started.
 
