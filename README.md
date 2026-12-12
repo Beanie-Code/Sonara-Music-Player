@@ -1,3 +1,4 @@
+<img width="949" height="620" alt="Screenshot 2026-12-11 204354" src="https://github.com/user-attachments/assets/94d347c9-2f73-41f0-8fa8-dbedf9ad0285" />
 Welcome to a new music offline music player that is nicely wrapped and easy to use.✅
 
 All user normal usage happens in the songLib folder.
@@ -32,3 +33,4 @@ naming is very similar to how the images are named. You take the entire name of 
 To even run this you need to have songLib have atleast one song in it.
 
 Playlists are coming soon.
+
